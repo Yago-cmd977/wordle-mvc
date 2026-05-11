@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordle MVC</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TELA INICIAL -->
+    <div id="start-screen">
+
+        <h1>WORDLE MVC</h1>
+
+        <p>Escolha o idioma / Choose your language</p>
+
+        <div class="buttons">
+            <button id="btn-pt">Português</button>
+            <button id="btn-en">English</button>
+        </div>
+
+    </div>
+
+    <!-- TELA DO JOGO -->
+    <div id="game-screen">
+
+        <div id="message"></div>
+
+        <div class="stats">
+
+            <div>
+                SCORE:
+                <span id="score">0</span>
+            </div>
+
+            <div>
+                ROUND:
+                <span id="round">1</span>
+            </div>
+
+            <div>
+                RESTANTES:
+                <span id="remaining">0</span>
+            </div>
+
+        </div>
+
+        <div id="board"></div>
+
+    </div>
+
+    <script type="module" src="controller.js"></script>
+
+</body>
+
+</html>
